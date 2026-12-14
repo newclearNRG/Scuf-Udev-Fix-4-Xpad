@@ -1,0 +1,4 @@
+# Load the `xpad` Linux kernel module when the "SCUF Valor Pro Wired XBOX
+# Gaming Controller" USB device is recognized.
+SUBSYSTEM=="usb", ACTION=="add|change", ATTR{idVendor}=="1b1c", RUN+="/usr/local/bin/scufudev.sh '$attr{idProduct}' '$attr{product}'"
+
